@@ -1,0 +1,1 @@
+window.CODELEVEL_CONFIG={supabaseUrl:'',supabaseAnonKey:''};
